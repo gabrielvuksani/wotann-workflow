@@ -1,4 +1,4 @@
-# wotann-workflow
+# @wotann/workflow
 
 Deterministic multi-agent orchestration for any agent harness.
 

@@ -1,6 +1,9 @@
 {
-  "name": "wotann-workflow",
+  "name": "@wotann/workflow",
   "version": "0.0.1",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Deterministic multi-agent orchestration for any agent harness",
   "license": "Apache-2.0",
   "author": "Gabriel Vuksani",
