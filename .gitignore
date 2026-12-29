@@ -10,3 +10,4 @@ coverage/
 /RESEARCH.md
 /TOS-RESEARCH.md
 /spikes/
+.pnpm-store
