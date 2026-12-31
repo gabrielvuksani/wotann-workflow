@@ -1,5 +1,7 @@
 # wotann-workflow
 
+> **Not developed.** This was an early plan. The repository has no working code, and the features below were never finished.
+
 Deterministic multi-agent orchestration for any agent harness.
 
 Write a workflow as a small JavaScript module using `agent()`, `parallel()`, and `pipeline()`, then run it with the agents you already use: Claude Code, Codex CLI, opencode, Ollama, LM Studio, or a raw model API.
@@ -10,7 +12,6 @@ Write a workflow as a small JavaScript module using `agent()`, `parallel()`, and
 - **Weak-model harness**: schema-constrained outputs, repair loops, voting, and verification gates that make small models reliable
 - **No lock-in**: one workflow file runs from any skills-aware harness, CI, or a bare terminal
 
-**Status: early development.** Interfaces and formats change without notice until 0.1.
 
 ## License
 
